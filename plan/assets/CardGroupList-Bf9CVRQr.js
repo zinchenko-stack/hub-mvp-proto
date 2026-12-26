@@ -1,0 +1,1 @@
+import{Ar as e,Qr as t,Yr as n,mt as r}from"./ui-kit-CXSMMYfJ.js";var i={},a={class:`d-flex flex-column gr-8`},o=r(i,[[`render`,function(r,i){return n(),e(`div`,a,[t(r.$slots,`default`)])}]]);export{o as t};

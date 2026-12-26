@@ -1,0 +1,1 @@
+var e=`#out-${encodeURIComponent(`Технолинк`)}`,t={},n=()=>e,r=()=>e,i=new Intl.RelativeTimeFormat(`ru`,{numeric:`auto`}),a=(e,t)=>new Date(e).toLocaleDateString(`ru`,t),o=e=>`${a(e,{day:`2-digit`,month:`2-digit`})}, ${a(e,{weekday:`short`}).toLowerCase()}`,s=e=>i.format(e,`day`);export{n as a,t as i,o as n,r as o,s as r,a as t};

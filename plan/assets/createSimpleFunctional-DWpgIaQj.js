@@ -1,0 +1,1 @@
+import{Di as e,Ei as t,Jt as n,Lr as r,tn as i}from"./ui-kit-CXSMMYfJ.js";function a(a,o=`div`,s){return n()({name:s??e(t(a.replace(/__/g,`-`))),props:{tag:{type:String,default:o},...i()},setup(e,{slots:t}){return()=>r(e.tag,{class:[a,e.class],style:e.style},t.default?.())}})}export{a as t};
